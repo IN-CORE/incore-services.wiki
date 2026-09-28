@@ -1,1 +1,2 @@
-Welcome to the incore-services wiki!
+* [incore‐services: Release Notes for Maintainers](https://github.com/IN-CORE/incore-services/wiki/incore%E2%80%90services:-Release-Notes-for-Maintainers)
+* [IN‐CORE Developer Setup](https://github.com/IN-CORE/incore-services/wiki/IN%E2%80%90CORE-Developer-Setup)
